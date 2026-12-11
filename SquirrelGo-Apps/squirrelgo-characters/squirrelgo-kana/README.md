@@ -20,7 +20,7 @@ Recorded clips play first; anything without one uses the device's Japanese text-
 
 ## Install the APK
 
-Download [`SquirrelGoKana.apk`](https://github.com/squirelworks/LanguageStudentDesk/releases/latest/download/SquirrelGoKana.apk) from the latest SquirrelGo release ([release page](https://github.com/squirelworks/LanguageStudentDesk/releases/latest)) and sideload it. That file is the native app. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choice `kana-native`.
+Download [`SquirrelGoKana.apk`](https://github.com/squirrelgo-institute/squirrelgo-kana/releases/latest/download/SquirrelGoKana.apk) from the latest SquirrelGo release ([release page](https://github.com/squirrelgo-institute/squirrelgo-kana/releases/latest)) and sideload it. That file is the native app. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choice `kana-native`.
 
 - Package id: `com.squirelworks.squirrelgokana`
 - Min Android: 7.0 (API 24)
