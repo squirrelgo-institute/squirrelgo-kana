@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 strokes/katakana.jsonl by: python3 data/tools/gen_strokes.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 strokes/katakana.jsonl by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Stroke order for katakana, from KanjiVG (https://kanjivg.tagaini.net, ©
 // Ulrich Apel, CC BY-SA 3.0), made by tools/build_strokes.py. Paths sit in a
 // 100 x 100 box; see www/js/strokes.js.

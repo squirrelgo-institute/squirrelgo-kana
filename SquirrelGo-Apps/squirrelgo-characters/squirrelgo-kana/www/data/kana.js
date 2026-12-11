@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/hiragana.json and alphabets/katakana.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/hiragana.json and alphabets/katakana.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Hiragana and katakana lessons for SquirrelGo Kana. null leaves an empty cell
 // in the chart. Lessons in the same group share a chart. All hints, example
 // choices and articles are original to this project.
